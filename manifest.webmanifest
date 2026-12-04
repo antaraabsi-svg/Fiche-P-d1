@@ -1,0 +1,27 @@
+{
+  "id": "./index.html",
+  "name": "منصة النماذج الرقمية — ديوان قطاع الشباب والرياضة",
+  "short_name": "نماذج الديوان",
+  "description": "منصة عربية تفاعلية لإعداد الوثائق البيداغوجية والإدارية للمؤسسات الشبابية وتصديرها بصيغة Word وPDF، وتعمل دون إنترنت.",
+  "lang": "ar",
+  "dir": "rtl",
+  "start_url": "./index.html?source=pwa",
+  "scope": "./",
+  "display": "standalone",
+  "display_override": ["standalone", "minimal-ui"],
+  "orientation": "any",
+  "background_color": "#faf8f2",
+  "theme_color": "#0f4d33",
+  "categories": ["education", "productivity"],
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ],
+  "shortcuts": [
+    { "name": "الصفحة الرئيسية", "short_name": "الرئيسية", "url": "./index.html?view=dashboard&source=shortcut", "icons": [{ "src": "icons/icon-192.png", "sizes": "192x192" }] },
+    { "name": "المشروع البيداغوجي (ملف المصادقة)", "short_name": "المشروع", "url": "./index.html?view=43&source=shortcut", "icons": [{ "src": "icons/icon-192.png", "sizes": "192x192" }] },
+    { "name": "أرشيف الوثائق", "short_name": "الأرشيف", "url": "./index.html?view=archive&source=shortcut", "icons": [{ "src": "icons/icon-192.png", "sizes": "192x192" }] },
+    { "name": "منشئ النماذج", "short_name": "المنشئ", "url": "./index.html?view=builder&source=shortcut", "icons": [{ "src": "icons/icon-192.png", "sizes": "192x192" }] }
+  ]
+}
