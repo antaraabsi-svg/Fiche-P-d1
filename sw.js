@@ -1,6 +1,6 @@
 /* عامل الخدمة لمنصة النماذج الرقمية.
    عند نشر نسخة جديدة من index.html غيّر رقم VERSION ليصل التحديث إلى المستخدمين. */
-const VERSION = 'diwan-pwa-v9';
+const VERSION = 'diwan-pwa-v10';
 const CORE = [
   './', './index.html', './manifest.webmanifest', './pwa.js',
   './vendor/tailwind.js', './vendor/filesaver-lite.js',
